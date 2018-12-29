@@ -12,5 +12,5 @@
 ## 目次
 
 * [イントロダクション](https://github.com/ZennoFact/JavaLearnig/wiki/Introduction)
-* [変数と型：基本編]（https://github.com/ZennoFact/JavaLearnig/wiki/Variable_and_Type_1）
+* [変数と型：基本編](https://github.com/ZennoFact/JavaLearnig/wiki/Variable_and_Type_1)
 * [ざっくり用語集](https://github.com/ZennoFact/JavaLearnig/wiki/Glossary)
