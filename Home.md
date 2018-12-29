@@ -12,4 +12,5 @@
 ## 目次
 
 * [イントロダクション](https://github.com/ZennoFact/JavaLearnig/wiki/Introduction)
-* [ざっくり用語集](https://github.com/ZennoFact/JavaLearnig/wiki/Grossary)
+* [変数と型：基本編]（https://github.com/ZennoFact/JavaLearnig/wiki/Variable And Type 1）
+* [ざっくり用語集](https://github.com/ZennoFact/JavaLearnig/wiki/Glossary)
