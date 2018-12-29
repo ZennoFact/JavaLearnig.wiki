@@ -8,3 +8,8 @@
 そこから，変数をざっくり学んだら，クラス，メソッド，反復処理や条件分岐を確認していき，最後に基本データ型です。   
 一通り学んだらIntroductionのプログラムを改造しながら（アップデートしながら）基礎のプログラミングテクニックを学んでいくことができればいいなと考えています。   
 このプロジェクトが，どこかの誰かの役に立てば幸いです。
+
+## 目次
+
+* [イントロダクション](https://github.com/ZennoFact/JavaLearnig/wiki/Introduction)
+* [ざっくり用語集](https://github.com/ZennoFact/JavaLearnig/wiki/Grossary)
