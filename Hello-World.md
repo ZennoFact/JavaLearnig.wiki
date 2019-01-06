@@ -19,4 +19,4 @@
 * 「()」の中に入っているものは引数(≒材料)です
 * 「.」が部品の接続に使います。日本語にすると「○○の××(先生の名前)」みたいな感じです
 * 「;」は一行の終了を表します
-* 「""」で囲われた範囲は「(文字列)[https://github.com/ZennoFact/JavaLearnig/wiki/Glossary#String]」として扱います
+* 「""」で囲われた範囲は「[文字列](https://github.com/ZennoFact/JavaLearnig/wiki/Glossary#String)」として扱います
